@@ -45,3 +45,15 @@ How OS maintain log data of different events.
 How to extract data from xml
 How API help programming language to connect wi operating system.
 How to store our code output directly in file.
+## Sample output
+
+Tested on my own Windows 11 machine (personal details hidden).
+
+![Output 1](explicit_credentals.png)
+*Caption: .Event ID 4648 (A logon was attempted using explicit credentials) retrieved from the Windows Security log on my own Windows 11 machine. Personal details are hidden.*
+
+![Output 2](successful_logon.png)
+*Caption: Event ID 4624 (Successful Logon) retrieved from the Windows Security log on my own Windows 11 machine. Personal details are hidden*
+
+![Output 3](special_previliges_assigns.png)
+*Caption: Event ID 4672 (Special privileges assigned to a new logon) retrieved from the Windows Security log on my own Windows 11 machine. Personal details are hidden.*
