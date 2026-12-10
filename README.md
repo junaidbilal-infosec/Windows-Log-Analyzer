@@ -42,9 +42,10 @@ run as Administrator.
 ## What I learned
 Where OS store log data and how to capture that data with the help of C++ programming.
 How OS maintain log data of different events.
-How to extract data from xml
+How to extract data from xml.
 How API help programming language to connect wi operating system.
-How to store our code output directly in file.
+How to use EvtQuery(), EvtNext(), EvtRender(), and EvtClose().
+How to generate security reports using C++.How to store our code output directly in file.
 ## Sample output
 
 Tested on my own Windows 11 machine (personal details hidden).
