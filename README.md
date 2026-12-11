@@ -63,7 +63,7 @@ Tested on my own Windows 11 machine (personal details hidden).
 ![Output 3](special_previliges_assigns.png)
 *Caption: Event ID 4672 (Special privileges assigned to a new logon) retrieved from the Windows Security log on my own Windows 11 machine. Personal details are hidden.*
 
-## Project Description
+## Project Documentation
 A C++-based Windows security tool that collects, analyses and reports
 security events from the Windows Security Event Log using the Windows
 Event Log API.
@@ -111,22 +111,6 @@ how SOC analysts collect and investigate security events.
 - Windows 10 or 11
 - MSYS2 with the UCRT64 environment and GCC
 - Administrator rights (needed to read the Security log)
-
-## How to Build and Run
-1. Open the MSYS2 UCRT64 terminal.
-2. Go to the project folder.
-3. Compile:
-   ```
-   type this cmd in terminal:
-  g++ -std=c++17 main.cpp -o analyzer.exe -lwevtapi
-  than type:
-  .\analyzer.exe
-   ```
-4. Run the program as Administrator:
-   ```
-   [ for example: ./analyzer.exe]
-   ```
-5. The report is saved as `[your report file name].txt`.
 
 ## Limitations
 - Reads events from the local machine only
